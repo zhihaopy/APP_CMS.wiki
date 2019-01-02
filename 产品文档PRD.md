@@ -8,7 +8,8 @@ _# PRD1：理论加值_
 6.	振动：当宠物穿戴设备和手机app连接成功/中断时，振动提醒。
 
 ## 前端产品使用了游戏化设计思维为产品本身进行了核心价值的加值
-* 该功能在前端产品文档 ：[智能养宠](https://zhihaopy.github.io/APP_team/#g=1&p=%E9%A6%96%E9%A1%B5%EF%BC%88%E9%BB%98%E8%AE%A4%EF%BC%89)
+* 该功能在前端产品文档 ：
+  * [智能养宠](https://zhihaopy.github.io/APP_team/#g=1&p=%E9%A6%96%E9%A1%B5%EF%BC%88%E9%BB%98%E8%AE%A4%EF%BC%89)
   * [智能遛狗](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E8%BF%90%E5%8A%A8)
   * [智能喂养](https://zhihaopy.github.io/APP_team/#g=1&p=%E5%AE%A0%E7%89%A9%E5%96%82%E9%A3%9F)
 
